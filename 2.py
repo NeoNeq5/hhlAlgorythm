@@ -3,10 +3,6 @@ from qiskit import QuantumCircuit, transpile
 from qiskit.visualization import plot_histogram
 from qiskit import QuantumRegister, ClassicalRegister
 from qiskit_aer import AerSimulator
-from qiskit.quantum_info import Statevector
-from matplotlib import pyplot as plt
-from pylatexenc import *
-from qiskit.circuit.library import QFT
 import numpy as np
 from numpy import pi
 from matplotlib import pyplot as plt
